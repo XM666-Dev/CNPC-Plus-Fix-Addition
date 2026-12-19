@@ -117,6 +117,7 @@
     "entity.MixinEntityNPCInterfaceReset",
     "entity.MixinEntityNPCInterfaceSeenBy",
     "entity.data.MixinDataDisplayTrackNpc",
+    "entity.MixinNpcVisibilityTracking",
     "entity.data.MixinDataDisplayDirtyFlags",
     "packets.MixinPacketNpcVisibleTruePosition",
     "controllers.data.MixinPlayerFactionDataDirty",
@@ -130,6 +131,8 @@
     "containers.MixinContainerNpcInterfaceDistance"
   ],
   "client": [
+    "client.ClientLevelNpcAccess",
+    "client.MixinPacketNpcVisibleTrueDuplicates",
     "script.EditBoxScrollAccess",
     "script.MixinGuiScriptEditor",
     "smelting.MixinGuiNPCGlobalMainMenuSmelting",
