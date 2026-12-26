@@ -164,6 +164,10 @@ CNPCPlus-Fix 采用**版本锁定策略**，固定所支持的 CustomNPCs 版本
 
 ## 社区反馈
 
+### 1.21.1 不可见 NPC 编辑日志
+
+日志默认开启，进入游戏后可在 `logs/latest.log` 中搜索 `[NpcEdit]`。专用服务器与客户端各自记录日志，可以对照排查。日志记录显隐切换、打开编辑器时的实体跟踪状态、客户端选中的实体，以及服务端读取或保存包的处理结果。可使用 JVM 参数 `-Dcnpcplus.debugNpcEditing=false` 关闭日志。
+
 CNPCPlus-Fix 的开发主要围绕 CustomNPCs 用户与制作者在实际使用过程中遇到的问题展开。
 
 可以在这里反馈使用 CustomNPCs 时遇到的问题，或者提出对 CNPC 改进的建议。

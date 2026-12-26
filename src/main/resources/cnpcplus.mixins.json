@@ -116,11 +116,14 @@
     "transport.MixinRoleTransporterUnlock",
     "entity.MixinEntityNPCInterfaceReset",
     "entity.MixinEntityNPCInterfaceSeenBy",
+    "entity.MixinNpcVisibilityTracking",
     "entity.data.MixinDataDisplayTrackNpc",
     "entity.data.MixinDataDisplayDirtyFlags",
     "packets.MixinPacketNpcVisibleTruePosition",
     "controllers.data.MixinPlayerFactionDataDirty",
     "packets.MixinPacketServerBasicTool",
+    "packets.MixinNpcEditPacketDiagnostics",
+    "packets.MixinSPacketGuiOpenInvisibleNpc",
     "util.MixinCustomNpcsDirCache",
     "container.MixinContainerNPCCompanionNull",
     "container.MixinContainerNPCFollowerNull",
@@ -130,6 +133,8 @@
     "containers.MixinContainerNpcInterfaceDistance"
   ],
   "client": [
+    "client.MixinPacketNpcEditDiagnostics",
+    "client.MixinPacketGuiOpenDiagnostics",
     "script.EditBoxScrollAccess",
     "script.MixinGuiScriptEditor",
     "smelting.MixinGuiNPCGlobalMainMenuSmelting",
