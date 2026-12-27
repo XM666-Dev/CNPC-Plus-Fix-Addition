@@ -20,7 +20,7 @@ public class MixinSPacketGuiOpenInvisibleNpc {
             target = "Lnoppes/npcs/NoppesUtilServer;setEditingNpc(Lnet/minecraft/world/entity/player/Player;Lnoppes/npcs/entity/EntityNPCInterface;)V"),
             require = 1)
     private static void cnpcplus$revealEditingTarget(Player player, EnumGuiType gui, EntityNPCInterface npc,
-                                                      BlockPos pos, CallbackInfo ci) {
+                                                     BlockPos pos, CallbackInfo ci) {
         if (gui != EnumGuiType.MainMenuDisplay || !CustomNpcs.EnableInvisibleNpcs
                 || !(player instanceof ServerPlayer editor) || !editor.getMainHandItem().is(CustomItems.wand)
                 || npc == null || npc.display.getVisible() != 1 || npc.tracking.contains(editor.getId())) return;
