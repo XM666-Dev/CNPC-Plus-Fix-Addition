@@ -23,6 +23,7 @@ public class MixinNpcVisibilityTracking {
             // This collection describes visibility, not vanilla tracking. Do not leave stale entries.
             npc.tracking.remove(playerMP.getId());
             ci.cancel();
+            return;
         }
 
         if (npc.tracking.contains(playerMP.getId())) {
